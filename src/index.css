@@ -1,0 +1,14 @@
+.bg-blue{
+    background-color: blue;
+}
+
+.bg-white{
+    background-color: rgb(246, 246, 255);
+}
+
+.text-white{
+    color: rgb(255, 255, 255);
+}
+.text-black{
+    color: rgb(0, 0, 0);
+}
